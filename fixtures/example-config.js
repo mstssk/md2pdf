@@ -14,7 +14,7 @@ const config = {
     margin: { top: "15mm", right: "15mm", bottom: "15mm", left: "15mm" },
     printBackground: true,
   },
-  stylesheet: ["fixtures/example.css"],
+  stylesheets: ["fixtures/example.css"],
 };
 
 export default config;

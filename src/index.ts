@@ -7,7 +7,7 @@ export interface Md2PdfConfig {
   dest: string;
   launch_options: LaunchOptions;
   pdf_options: PDFOptions;
-  stylesheet: string[];
+  stylesheets: string[];
 }
 
 export async function md2pdf(mdPath: string, config: Md2PdfConfig) {
@@ -27,7 +27,7 @@ async function generatePdfViaPuppeteer(
 ) {
   const launchOptions = config.launch_options;
   const pdfOptions = config.pdf_options;
-  const styleSheets = config.stylesheet ?? [];
+  const styleSheets = config.stylesheets ?? [];
 
   // Launch the browser and open a new blank page.
   const browser = await puppeteer.launch(launchOptions);
